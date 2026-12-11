@@ -1,0 +1,36 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+from robottraderslab_core._internal.exceptions import (
+    BotCriticalError,
+    DataError,
+    DownloadError,
+    ExchangeConnectionError,
+    ExchangeCriticalError,
+    ExchangeRecoverableError,
+    ExchangeTransientError,
+    InsufficientMarginError,
+    InvalidTimeframeError,
+    MissingOhlcvDataError,
+    NoOpenPositionError,
+    ProfileConfigError,
+    ProfileError,
+    RateLimitExceededError,
+    SymbolNotListedError,
+)
+
+__all__ = [
+    "BotCriticalError",
+    "DataError",
+    "DownloadError",
+    "ExchangeConnectionError",
+    "ExchangeCriticalError",
+    "ExchangeRecoverableError",
+    "ExchangeTransientError",
+    "InsufficientMarginError",
+    "InvalidTimeframeError",
+    "MissingOhlcvDataError",
+    "NoOpenPositionError",
+    "ProfileConfigError",
+    "ProfileError",
+    "RateLimitExceededError",
+    "SymbolNotListedError",
+]

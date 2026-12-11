@@ -1,0 +1,7 @@
+.rtlab/
+data/
+logs/
+backtests/
+reports/
+grid-searches/
+secrets.toml
